@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f0e8">
+  <meta name="description" content="A quiet daily check-in from N.A.N.A. and Dr. Luuk.">
+  <title>Daily Check-In — Bite's Bakery</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="widget" aria-label="Daily check-in">
+    <div class="starfield" aria-hidden="true">
+      <span class="star star-1">✦</span><span class="star star-2">·</span>
+      <span class="star star-3">✧</span><span class="star star-4">·</span>
+      <span class="star star-5">✦</span><span class="star star-6">·</span>
+      <span class="star star-7">✧</span><span class="star star-8">·</span>
+      <span class="star star-9">✦</span><span class="star star-10">·</span>
+      <span class="star star-11">✧</span><span class="star star-12">·</span>
+      <span class="star star-13">✦</span><span class="star star-14">·</span>
+      <span class="star star-15">✧</span><span class="star star-16">·</span>
+      <span class="star star-17">✦</span><span class="star star-18">·</span>
+      <span class="star star-19">✧</span><span class="star star-20">·</span>
+    </div>
+    <section class="clock-panel" aria-label="Your local time">
+      <div class="clock-mark" aria-hidden="true"><span class="mark-core"></span></div>
+      <div class="clock-copy">
+        <time class="clock-time" id="localTime">--:--</time>
+        <p class="clock-date" id="localDate">Your local time</p>
+      </div>
+    </section>
+    <span class="rule" aria-hidden="true"></span>
+    <section class="message-panel" aria-live="polite" aria-atomic="true">
+      <p class="message-kicker" id="messageKicker">N.A.N.A. // DAILY STATUS</p>
+      <h1 class="message-title" id="messageTitle">Good evening.</h1>
+      <p class="message-copy" id="messageCopy">Daily check-in initialized. Please take a moment to assess your current needs.</p>
+      <a class="message-note" id="messageNote" href="#" target="_blank" rel="noopener noreferrer" hidden></a>
+    </section>
+    <button class="note-button" id="noteButton" type="button">
+      <span>Request Check-In</span><span class="button-mark" aria-hidden="true">↗</span>
+    </button>
+  </main>
+</body>
+</html>
